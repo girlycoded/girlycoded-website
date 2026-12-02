@@ -8,9 +8,9 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
-        journal: resolve(__dirname, 'journal.html'),
-		portfolio: resolve(__dirname, 'portfolio.html'),
-		profile: resolve(__dirname, 'profile.html'),
+        // journal: resolve(__dirname, 'journal.html'),
+		// portfolio: resolve(__dirname, 'portfolio.html'),
+		// profile: resolve(__dirname, 'profile.html'),
 		guestbook: resolve(__dirname, 'guestbook.html'),
 		sitemap: resolve(__dirname, 'sitemap.html'),
 		not_found: resolve(__dirname, 'not_found.html'),
