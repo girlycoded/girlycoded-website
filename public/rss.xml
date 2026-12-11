@@ -6,7 +6,7 @@
 		<title>Girlycoded</title>
 		<link>https://girlycoded.com/index.html</link>
 		<description>Updates from my site</description>
-		<item>
+		<!-- <item>
 			<title>May Journal Entries</title>
 	 		<link>https://girlycoded.com/blog/05-2026.html</link>
 			<description>Created may journal entries!</description>
@@ -26,6 +26,6 @@
 			<description>Created dedicated journal page for each month of each year! You can read about how I made my website if you'd like :D</description>
 			<pubDate>Sat, 28 Mar 2026 12:00:00 GMT</pubDate>
 			<guid>post1</guid>
-		</item>
+		</item> -->
 	</channel>
 </rss>

@@ -13,7 +13,7 @@
     "vite": "^8.0.0"
   },
   "dependencies": {
-    "bestzip": "^2.2.2",
+    "bestzip": "^4.0.5",
     "marked": "^17.0.4",
     "vite-plugin-static-copy": "^3.3.0"
   }
