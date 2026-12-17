@@ -13,8 +13,10 @@
     "vite": "^8.0.0"
   },
   "dependencies": {
-    "bestzip": "^4.0.5",
     "marked": "^17.0.4",
     "vite-plugin-static-copy": "^3.3.0"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }
